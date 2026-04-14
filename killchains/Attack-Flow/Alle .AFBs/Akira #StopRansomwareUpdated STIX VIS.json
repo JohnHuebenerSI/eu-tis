@@ -1,0 +1,1797 @@
+{
+  "type": "bundle",
+  "id": "bundle--95b8129f-4e0a-4534-b278-a9b71fdfb123",
+  "spec_version": "2.1",
+  "created": "2026-03-13T15:42:08.340Z",
+  "modified": "2026-03-13T15:42:08.340Z",
+  "objects": [
+    {
+      "type": "extension-definition",
+      "id": "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "spec_version": "2.1",
+      "created": "2022-08-02T19:34:35.143Z",
+      "modified": "2022-08-02T19:34:35.143Z",
+      "name": "Attack Flow",
+      "description": "Extends STIX 2.1 with features to create Attack Flows.",
+      "created_by_ref": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "schema": "https://center-for-threat-informed-defense.github.io/attack-flow/stix/attack-flow-schema-2.0.0.json",
+      "version": "2.0.0",
+      "extension_types": [
+        "new-sdo"
+      ],
+      "external_references": [
+        {
+          "source_name": "Documentation",
+          "description": "Documentation for Attack Flow",
+          "url": "https://center-for-threat-informed-defense.github.io/attack-flow"
+        },
+        {
+          "source_name": "GitHub",
+          "description": "Source code repository for Attack Flow",
+          "url": "https://github.com/center-for-threat-informed-defense/attack-flow"
+        }
+      ]
+    },
+    {
+      "type": "identity",
+      "id": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "spec_version": "2.1",
+      "created": "2022-08-02T19:34:35.143Z",
+      "modified": "2022-08-02T19:34:35.143Z",
+      "created_by_ref": "identity--fb9c968a-745b-4ade-9b25-c324172197f4",
+      "name": "MITRE Center for Threat-Informed Defense",
+      "identity_class": "organization"
+    },
+    {
+      "type": "attack-flow",
+      "id": "attack-flow--44724fe3-edbd-4d88-b7cc-ed86e3441c8c",
+      "spec_version": "2.1",
+      "created": "2024-05-09T22:12:22.858Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "created_by_ref": "identity--e72e9800-8a54-4ecf-a0fb-aa672c295e4e",
+      "start_refs": [
+        "attack-action--69421f73-38a3-4b2e-a581-ed68685b5b0b",
+        "attack-action--3a759887-caec-42f3-916f-38eafa1ece43",
+        "attack-action--9e2ae49f-b53b-4623-905b-a6c31a4ad7d7",
+        "attack-action--712efdbf-edfb-43e5-bfab-e323c47a9be5",
+        "attack-action--a043465b-83de-4e2a-b6a7-f9cb93c70249",
+        "attack-action--0a23c4f2-afaa-4835-a914-d590ebe79325"
+      ],
+      "name": "Akira #StopRansomware CISA Update November 2025",
+      "description": "Originally published April 18, 2024, this advisory was updated Nov. 13, 2025, with information on\nnew Akira ransomware activity that presents an imminent threat to critical infrastructure. Updated \ninformation is labeled with “Update Nov. 13, 2025” at the beginning and “End Update” at the end of \nsections that include substantive new information, such as new Akira threat actor activity, TTPs, and IOCs.",
+      "scope": "incident",
+      "external_references": [
+        {
+          "source_name": "CISA",
+          "description": "Akira ransomware threat actors are associated with other groups known as Storm-1567, Howling Scorpius, \nPunk Spider, and Gold Sahara, and may have connections to the defunct Conti ransomware group. Akira \nthreat actors primarily target small- and medium-sized businesses, but have also impacted larger \norganizations across various sectors. They have a notable preference for educational institutions and \norganizations in the Critical Manufacturing, Information Technology, Healthcare and Public Health, \nFinancial Services, and Food and Agriculture sectors",
+          "url": "https://www.cisa.gov/sites/default/files/2025-12/aa24-109a-stopransomware-akira-ransomware.pdf"
+        }
+      ]
+    },
+    {
+      "type": "identity",
+      "id": "identity--e72e9800-8a54-4ecf-a0fb-aa672c295e4e",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.340Z",
+      "modified": "2026-03-13T15:42:08.340Z",
+      "name": "Simone Kraus",
+      "identity_class": "individual"
+    },
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Akira",
+      "description": "#StopRansomware: Akira Ransomware",
+      "aliases": [
+        "Storm-1567, Howling Scorpius, \nPunk Spider, and Gold Sahara"
+      ],
+      "first_seen": "2023-03-01T00:00:00.000Z",
+      "goals": [
+        "Financial"
+      ],
+      "sophistication": "4/5",
+      "primary_motivation": "Double Extortion"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--56f21d52-4087-4a07-a7ab-e7650436ea2f",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Several Vulnerabilities",
+      "tactic_id": "TA0001",
+      "tactic_ref": "x-mitre-tactic--ffd5bcee-6e16-4dd2-8eca-7b3beedf33ca",
+      "technique_id": "T1190",
+      "technique_ref": "attack-pattern--3f886f2a-874f-4333-b794-aa6075009b1c",
+      "description": "Update Nov. 13, 2025: \nCVE-2020-3580 [CWE-79: Improper Neutralization of Input During Web Page Generation (‘Cross\u0002site Scripting’)];3\nCVE-2023-28252 [CWE-122: Heap-based Buffer Overflow];4 and\nCVE-2024-37085 [CWE-305: Authentication Bypass by Primary Weakness]",
+      "effect_refs": [
+        "attack-operator--6ce72203-8609-4537-bf93-87db4dcaa02a"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--69421f73-38a3-4b2e-a581-ed68685b5b0b",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Remote Desktop Protokol",
+      "tactic_id": "TA0001",
+      "tactic_ref": "x-mitre-tactic--ffd5bcee-6e16-4dd2-8eca-7b3beedf33ca",
+      "technique_id": "T1133",
+      "technique_ref": "attack-pattern--10d51417-ee35-4589-b1ff-b6df1c334e8d",
+      "description": "Akira threat actors have used remote\naccess services, such as RDP/VPN\nconnection to gain initial access.",
+      "effect_refs": [
+        "attack-operator--6ce72203-8609-4537-bf93-87db4dcaa02a"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--3a759887-caec-42f3-916f-38eafa1ece43",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Spear Phishing / Spear Phsishing Link",
+      "tactic_id": "TA0001",
+      "tactic_ref": "x-mitre-tactic--ffd5bcee-6e16-4dd2-8eca-7b3beedf33ca",
+      "technique_id": "T1566.001",
+      "technique_ref": "attack-pattern--2e34237d-8574-43f6-aace-ae2915de8597",
+      "description": "Akira threat actors use phishing\nemails with malicious attachments to\ngain access to networks and use phishing\nemails with malicious links to gain\naccess to networks.",
+      "effect_refs": [
+        "attack-operator--6ce72203-8609-4537-bf93-87db4dcaa02a"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--9e2ae49f-b53b-4623-905b-a6c31a4ad7d7",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Valid Credentials",
+      "tactic_id": "TA0001",
+      "tactic_ref": "x-mitre-tactic--ffd5bcee-6e16-4dd2-8eca-7b3beedf33ca",
+      "technique_id": "T1078",
+      "technique_ref": "attack-pattern--b17a1a56-e99c-403c-8948-561df0cffe81",
+      "description": "Akira threat actors obtain and abuse\ncredentials of existing accounts as a\nmeans of gaining initial access.",
+      "effect_refs": [
+        "attack-operator--6ce72203-8609-4537-bf93-87db4dcaa02a"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--6ce72203-8609-4537-bf93-87db4dcaa02a",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR",
+      "effect_refs": [
+        "attack-condition--bb58c189-f8d5-4116-bf3e-84c44d32ea82"
+      ]
+    },
+    {
+      "type": "attack-condition",
+      "id": "attack-condition--bb58c189-f8d5-4116-bf3e-84c44d32ea82",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "Initial Access is obtained"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--e47998a9-c0e6-47e5-8ff5-6d3ff6435759",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "New Domain Account",
+      "tactic_id": "TA0003",
+      "tactic_ref": "x-mitre-tactic--5bc1d813-693e-4823-9961-abf9af4b0e92",
+      "technique_id": "T1136.002",
+      "technique_ref": "attack-pattern--7610cada-1499-41a4-b3dd-46467b68d177",
+      "description": "Once initial access is obtained, Akira threat actors attempt to abuse the functions of domain\ncontrollers by creating new domain accounts [T1136.002] to establish persistence. In some instances,\nthe FBI identified Akira threat actors creating an administrative account named itadm.",
+      "effect_refs": [
+        "attack-action--6cf601d8-2fa2-496c-a968-358286834529"
+      ],
+      "asset_refs": [
+        "attack-asset--ec9ac88a-f29e-4ea4-8af3-6304cc968fe3"
+      ]
+    },
+    {
+      "type": "user-account",
+      "id": "user-account--0136fde6-6914-4e87-8618-52df6eaad529",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "user_name": "itadm",
+      "display_name": "New IT Admin Account itadm"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--76828c4a-9c76-46b3-8903-2230ce39bb4e",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "OS Credential",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1003.001",
+      "technique_ref": "attack-pattern--65f2d882-3f41-4d48-8a06-29af77ec9f90",
+      "description": "Extract credentials stored in the process memory of the Local Security Authority Subsystem Service (LSASS) [T1003.001]. Akira threat actors also use credential scraping tools [T1003] like Mimikatz and LaZagne to aid in privilege escalation.",
+      "effect_refs": [
+        "attack-action--7183ff7d-7ebe-4ed1-b177-7c92197fe6fe",
+        "attack-action--2ac882c3-4128-4b41-96d6-7f45e1db721b",
+        "attack-action--3ee43e7d-68c7-4c24-bafc-a6b276291d58",
+        "attack-action--645cb6b0-fc35-40fe-9e1d-20f6e0c6f30f"
+      ],
+      "command_ref": "process--7191a223-424f-456a-ad32-c337ebcb9835"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--6cf601d8-2fa2-496c-a968-358286834529",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Kerberoasting",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1558.003",
+      "technique_ref": "attack-pattern--f2877f7f-9a4c-4251-879f-1224e3006bee",
+      "description": "According to FBI and open source reporting, Akira threat actors leverage post-exploitation attack\ntechniques, such as Kerberoasting",
+      "effect_refs": [
+        "attack-action--76828c4a-9c76-46b3-8903-2230ce39bb4e"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "tool--93555eff-8c08-409c-b003-0c60d2ca65a3",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Mimkatz"
+    },
+    {
+      "type": "tool",
+      "id": "tool--4c69b4a4-6a6f-4141-ac76-fefaf88ce2dd",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "LaZagne"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--2ac882c3-4128-4b41-96d6-7f45e1db721b",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Recon - System Network Discovery",
+      "tactic_id": "TA0007",
+      "tactic_ref": "x-mitre-tactic--c17c5845-175e-4421-9713-829d0573dbc9",
+      "technique_id": "T1016",
+      "technique_ref": "attack-pattern--707399d6-ab3e-4963-9315-d9d3818cd6a0",
+      "description": "Tools like\nSoftPerfect and Advanced IP Scanner are often used for network device discovery (reconnaissance)\npurposes [T1016] and net Windows commands are used to identify domain controllers [T1018] and\ngather information on domain trust relationships [T1482].",
+      "effect_refs": [
+        "attack-operator--c7fe5bd3-1034-439d-9eb2-2776b620dad3"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--3ee43e7d-68c7-4c24-bafc-a6b276291d58",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Recon - Remote System Discovery",
+      "tactic_id": "TA0007",
+      "tactic_ref": "x-mitre-tactic--c17c5845-175e-4421-9713-829d0573dbc9",
+      "technique_id": "T1018",
+      "technique_ref": "attack-pattern--e358d692-23c0-4a31-9eb6-ecc13a8d7735",
+      "description": "Akira threat actors use nltest /\ndclist to amass a listing of other\nsystems by IP address, hostname, or\nother logical identifiers on a network.",
+      "effect_refs": [
+        "attack-action--8fdffd56-c81f-4de4-af14-2dcf93b25f74",
+        "attack-operator--c7fe5bd3-1034-439d-9eb2-2776b620dad3"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--645cb6b0-fc35-40fe-9e1d-20f6e0c6f30f",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Recon Domain Trust",
+      "tactic_id": "TA0007",
+      "tactic_ref": "x-mitre-tactic--c17c5845-175e-4421-9713-829d0573dbc9",
+      "technique_id": "T1482",
+      "technique_ref": "attack-pattern--767dbf9e-df3f-45cb-8998-4903ab5f80c0",
+      "description": "Akira threat actors use the net\nWindows command to enumerate\ndomain information",
+      "effect_refs": [
+        "attack-operator--c7fe5bd3-1034-439d-9eb2-2776b620dad3"
+      ],
+      "command_ref": "process--78e5163d-3178-4869-ae4c-baba6576259b"
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--c7fe5bd3-1034-439d-9eb2-2776b620dad3",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "AND",
+      "effect_refs": [
+        "attack-action--3eadda89-134b-40ec-8b87-e4fbf9dff062",
+        "attack-action--9e845cb5-12f0-491f-808d-28e96884d43f"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "tool--cf42931c-d967-4919-b079-6e2834a4942e",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Advanced IP Scanner",
+      "description": "A network scanner is used to locate all the computers on a network and conduct a\nscan of their ports. The program shows all network devices, gives access to\nshared folders, and provides remote control of computers (via RDP and Radmin)."
+    },
+    {
+      "type": "tool",
+      "id": "tool--24f0f845-f8af-4a71-aae8-30fb9a639ccb",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Soft Perfect",
+      "description": "A network scanner (netscan.exe) used to ping computers, scan ports, discover\nshared folders, and retrieve information about network devices via Windows\nManagement Instrumentation (WMI), Simple Network Management Protocol\n(SNMP), HTTP, Secure Shell (SSH) and PowerShell. It also scans for remote\nservices, registry, files, and performance counters."
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--3eadda89-134b-40ec-8b87-e4fbf9dff062",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Disable or Modify Tools",
+      "tactic_id": "TA0005",
+      "tactic_ref": "x-mitre-tactic--78b23412-0651-46d7-a540-170a1ce8bd5a",
+      "technique_id": "T1562.001",
+      "technique_ref": "attack-pattern--ac08589e-ee59-4935-8667-d845e38fe579",
+      "description": "As Akira threat actors prepare for lateral movement, they commonly disable security software to avoid\ndetection. Cybersecurity researchers have observed Akira threat actors using PowerTool to exploit the Zemana AntiMalware driver and terminate antivirus-related processes [T1562.001]. To evade detection, Akira threat actors implement techniques \nsuch as uninstalling endpoint detection and response (EDR) systems",
+      "effect_refs": [
+        "attack-operator--2b2a45f8-0a21-488b-b3c9-931097a4b4ba"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "tool--3771c325-6369-4e28-bc0e-df173f86282c",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "PowerTool",
+      "description": "Cybersecurity researchers observed Akira threat actors using PowerTool to exploit the Zemana \nAntiMalware driver10 and terminate antivirus-related processes"
+    },
+    {
+      "type": "attack-condition",
+      "id": "attack-condition--97bb4f4c-9cdb-4059-9a81-603cf4c11e98",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "Infected device without EDR"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--101cab98-5e72-4808-9e1c-f855c95689c1",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Leverage Tools for Exfilatration",
+      "tactic_id": "TA0010",
+      "tactic_ref": "x-mitre-tactic--9a4e74ab-5008-408c-84bf-a10dfbc53462",
+      "technique_id": "T1537",
+      "technique_ref": "attack-pattern--d4bdbdea-eaec-4071-b4f9-5105e12ea4b6",
+      "description": "To establish command and control channels, threat actors leverage readily\navailable tools like AnyDesk, MobaXterm, RustDesk, Ngrok, and Cloudflare Tunnel, enabling exfiltration through various protocols such as File Transfer Protocol (FTP), Secure File Transfer Protocol (SFTP), and cloud storage services like Mega [T1537] to connect to exfiltration servers. Akira threat actors use legitimate\ndesktop support software like\nAnyDesk to obtain remote access to\nvictim systems.",
+      "effect_refs": [
+        "attack-operator--0253e4df-e2c5-4ed6-a97c-67f492d2b22a",
+        "attack-operator--10fada73-4f87-4be0-90cd-bd13b5ef8607"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--bb422985-4cf4-4407-af6e-46f0f55401d5",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Archive Collection with WinRAR",
+      "tactic_id": "TA0009",
+      "tactic_ref": "x-mitre-tactic--d108ce10-2419-4cf9-a774-46161d6c6cfe",
+      "technique_id": "T1560.001",
+      "technique_ref": "attack-pattern--00f90846-cbd1-4fc5-9233-df5c2bf2a662",
+      "effect_refs": [
+        "attack-operator--0253e4df-e2c5-4ed6-a97c-67f492d2b22a"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--9ad8885f-12c4-487c-bc54-13746d474100",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Exfiltrate Data with Rclone",
+      "tactic_id": "TA0010",
+      "tactic_ref": "x-mitre-tactic--9a4e74ab-5008-408c-84bf-a10dfbc53462",
+      "technique_id": "T1048",
+      "technique_ref": "attack-pattern--a19e86f8-1c0a-4fea-8407-23b73d615776",
+      "description": "Akira threat actors leverage tools such as FileZilla, WinRAR [T1560.001], WinSCP, and RClone to exfiltrate data.",
+      "effect_refs": [
+        "attack-operator--0253e4df-e2c5-4ed6-a97c-67f492d2b22a"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--0253e4df-e2c5-4ed6-a97c-67f492d2b22a",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "AND",
+      "effect_refs": [
+        "attack-action--2a39208b-e66d-4115-8271-40d3820854a4",
+        "attack-action--ffd74483-72e2-4af8-88e9-b8e77b6777a9"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--df79cdb6-fd59-49ff-8e16-ab5c621101ba",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Financial Theft: Double-Extortion",
+      "tactic_id": "TA0040",
+      "tactic_ref": "x-mitre-tactic--5569339b-94c2-49ee-afb3-2222936582c8",
+      "technique_id": "T1657",
+      "technique_ref": "attack-pattern--851e071f-208d-4c79-adc6-5974c85c78f3",
+      "description": "Akira threat actors use a doubleextortion model for financial gain."
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--99b9b99d-1b9f-45ab-8b2f-1fc002f8a5f1",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Data Encrypted for Impact Akira",
+      "tactic_id": "TA0040",
+      "tactic_ref": "x-mitre-tactic--5569339b-94c2-49ee-afb3-2222936582c8",
+      "technique_id": "T1486",
+      "technique_ref": "attack-pattern--b80d107d-fa0d-4b60-9684-b0433e8bdba0",
+      "description": "Akira threat actors utilize a sophisticated hybrid encryption scheme to lock data. This involves\ncombining a ChaCha20 stream cipher with an RSA public-key cryptosystem for speed and secure key exchange [T1486]. This multilayered approach tailors encryption methods based on file type and size and is capable of full or partial encryption. Encrypted files are appended with either a .akira or\n.powerranges extension. To further inhibit system recovery, Akira’s encryptor (w.exe) utilizes PowerShell commands to delete volume shadow copies (VSS) on Windows systems [T1490].\nAdditionally, a ransom note named fn.txt appears in both the root directory (C:) and each users’\nhome directory (C:\\Users).",
+      "effect_refs": [
+        "attack-action--7833b69d-85b7-4d5d-9b28-53cf50445f04"
+      ]
+    },
+    {
+      "type": "attack-condition",
+      "id": "attack-condition--767e1976-91e0-458e-909b-52122d68e032",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "Data is exfiltrated"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--7833b69d-85b7-4d5d-9b28-53cf50445f04",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Defacement: Internal Defacement - Ransome note",
+      "tactic_id": "TA0040",
+      "tactic_ref": "x-mitre-tactic--5569339b-94c2-49ee-afb3-2222936582c8",
+      "technique_id": "T1491.001",
+      "technique_ref": "attack-pattern--8c41090b-aa47-4331-986b-8c9a51a91103",
+      "description": "The Akira ransom note provides each company with a unique code and instructions\nto contact the threat actors via a .onion URL",
+      "effect_refs": [
+        "attack-action--0ff267fd-635a-4e2d-87c5-c6d20065f867",
+        "attack-action--0884e110-3cf6-4c5b-ae18-483a79b03b0b",
+        "attack-operator--cfd26a83-2a77-4890-b779-b0727d426f21"
+      ]
+    },
+    {
+      "type": "file",
+      "id": "file--002d129a-4b2b-4dc7-a71f-dbf5d9641a1c",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": ".akira"
+    },
+    {
+      "type": "file",
+      "id": "file--bf645649-d9b0-4c16-993c-041310ba5ef4",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": ".powerranges"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--74c00ca6-da1d-4686-9bbb-580345729bab",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Inhibit System RecoveryVSS deletion via PowerShell",
+      "tactic_id": "TA0040",
+      "tactic_ref": "x-mitre-tactic--5569339b-94c2-49ee-afb3-2222936582c8",
+      "technique_id": "T1490",
+      "technique_ref": "attack-pattern--f5d8eed6-48a9-4cdf-a3d7-d1ffa99c3d2a",
+      "description": "Akira threat actors delete volume\nshadow copies on Windows systems.",
+      "effect_refs": [
+        "attack-operator--7b1f7e60-7b2c-42ac-aa4f-11d778880e95"
+      ]
+    },
+    {
+      "type": "file",
+      "id": "file--cf28dd39-b696-4316-b5eb-484c3c784cc4",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "fn.txt"
+    },
+    {
+      "type": "directory",
+      "id": "directory--787df439-ce3f-4825-a844-e140e122aa1a",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "path": "C: or C:\\Users"
+    },
+    {
+      "type": "tool",
+      "id": "tool--7822c587-6ec0-4e03-8f33-5e4960702954",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Rclone",
+      "description": "A command line program used to sync files with cloud storage services\n[T1567.002] such as Mega."
+    },
+    {
+      "type": "tool",
+      "id": "tool--bfae396c-45bf-4a68-b98f-0bcf06d35645",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "winrar-x64-623.exe",
+      "description": "Network file transfer program with the MD5 hash: 7a647af3c112ad805296a22b2a276e7c"
+    },
+    {
+      "type": "process",
+      "id": "process--7191a223-424f-456a-ad32-c337ebcb9835",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "command_line": "rundll32.exe c:\\Windows\\System32\\comsvcs.dll, MiniDump"
+    },
+    {
+      "type": "process",
+      "id": "process--c9c87e10-67a7-44a0-9c56-7323163a4ef7",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "command_line": "C:\\windows\\temp\\lsass.dmp full"
+    },
+    {
+      "type": "process",
+      "id": "process--b23164b0-bc5b-4f20-a6cd-e21491875cd7",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "command_line": "powershell.exe -Command \"Get-WmiObject Win32_Shadowcopy | Remove-WmiObject\""
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--7183ff7d-7ebe-4ed1-b177-7c92197fe6fe",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Process Discovery",
+      "tactic_id": "TA0007",
+      "tactic_ref": "x-mitre-tactic--c17c5845-175e-4421-9713-829d0573dbc9",
+      "technique_id": "T1057",
+      "technique_ref": "attack-pattern--8f4a33ec-8b1f-4b80-a2f6-642b2e479580",
+      "description": "Akira threat actors use the Tasklist\nutility to obtain details on running\nprocesses via PowerShell.",
+      "effect_refs": [
+        "attack-operator--c7fe5bd3-1034-439d-9eb2-2776b620dad3"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--8fdffd56-c81f-4de4-af14-2dcf93b25f74",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Permission Groups Discovery: Domain Groups",
+      "tactic_id": "TA0007",
+      "tactic_ref": "x-mitre-tactic--c17c5845-175e-4421-9713-829d0573dbc9",
+      "technique_id": "T1069.002",
+      "technique_ref": "attack-pattern--2aed01ad-3df3-4410-a8cb-11ea4ded587c",
+      "description": "Akira threat actors use the net group\n/domain command to attempt to find\ndomain level groups and permission\nsettings.",
+      "effect_refs": [
+        "attack-operator--c7fe5bd3-1034-439d-9eb2-2776b620dad3"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--a4596a30-437d-45cb-8362-1799815af1a6",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Ingress Tool Transfer of RMM Tools like AnyDesk",
+      "tactic_id": "TA0011",
+      "tactic_ref": "x-mitre-tactic--f72804c5-f15a-449e-a5da-2eecd181f813",
+      "technique_id": "T1105",
+      "technique_ref": "attack-pattern--e6919abc-99f9-4c6c-95a5-14761e7b2add",
+      "description": "Akira threat actors use legitimate\ndesktop support software like\nAnyDesk to obtain remote access to\nvictim systems.",
+      "effect_refs": [
+        "attack-operator--c33de82d-a45f-47fd-a658-abebdcf27100",
+        "attack-action--b4f2148c-6423-4a58-8037-45b8ce5e8e79",
+        "attack-action--2bec2a5a-f04c-42dd-9a17-52a049aab315"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--712efdbf-edfb-43e5-bfab-e323c47a9be5",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Brute Force",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1110",
+      "technique_ref": "attack-pattern--a93494bb-4b80-4ea1-8695-3236a49916fd",
+      "description": "Update November 2025\nAkira threat actors gain access to VPN products such as SonicWall by stealing login credentials or \nexploiting vulnerabilities like CVE-2024-40766. In some instances, they gain initial access through \ncompromised VPN credentials, potentially by using initial access brokers or brute-forcing VPN endpoints\n[T1110]",
+      "effect_refs": [
+        "attack-operator--8ed12152-fd6c-42eb-a53e-8eb58b58ba6d"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--a043465b-83de-4e2a-b6a7-f9cb93c70249",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Password Spraying",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1110.003",
+      "technique_ref": "attack-pattern--692074ae-bb62-4a5e-a735-02cb6bde458c",
+      "description": "Update November 2025\nAdditionally, Akira threat actors deploy password spraying techniques, using tools such as \nSharpDomainSpray to gain access to account credentials [T1110.003]",
+      "effect_refs": [
+        "attack-operator--8ed12152-fd6c-42eb-a53e-8eb58b58ba6d"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--8ed12152-fd6c-42eb-a53e-8eb58b58ba6d",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "AND"
+    },
+    {
+      "type": "tool",
+      "id": "tool--5d24bdde-38a3-4024-b7a6-999df624491a",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "SharpDomainSpray",
+      "description": "Gain access to account credentials",
+      "tool_types": [
+        "Hacking Tool"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--0a23c4f2-afaa-4835-a914-d590ebe79325",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Secure Shell \n(SSH) protocol by exploiting a router’s IP",
+      "tactic_id": "TA0008",
+      "tactic_ref": "x-mitre-tactic--7141578b-e50b-4dcc-bfa4-08a8dd689e9e",
+      "technique_id": "T1021.004",
+      "technique_ref": "attack-pattern--2db31dcd-54da-405d-acef-b9129b816ed6",
+      "description": "In other incidents, indicators suggest that Akira threat actors gained initial access through the Secure Shell \n(SSH) protocol by exploiting a router’s IP address [T1021.004]. After tunneling through a targeted router, Akira threat actors exploit publicly available vulnerabilities, such as those found in the Veeam Backup and\nReplication component of unpatched Veeam backup servers [T1068] (CVE-2023-27532 and CVE-2024-\n40711)",
+      "confidence": 70,
+      "effect_refs": [
+        "attack-action--56f21d52-4087-4a07-a7ab-e7650436ea2f"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--7365d96b-5638-4857-a544-7818cc0a30cf",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Using Visual Basic (VB) scripts for Autononmous Task Execution",
+      "tactic_id": "TA0002",
+      "tactic_ref": "x-mitre-tactic--4ca45d45-df4d-4613-8980-bac22d278fa5",
+      "technique_id": "T1059.005",
+      "technique_ref": "attack-pattern--dfd7cc1d-e1d8-4394-a198-97c4cab8aa67",
+      "description": "Akira threat actors frequently execute malicious commands by using Visual Basic (VB) scripts (event-driven \nprogramming languages that allow documents to contain macros to improve functionality through \nautonomous task execution)",
+      "effect_refs": [
+        "attack-action--e47998a9-c0e6-47e5-8ff5-6d3ff6435759"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "tool--68887d9e-d94f-4e0b-8b94-32e01c9e45fb",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "NetScan"
+    },
+    {
+      "type": "process",
+      "id": "process--78e5163d-3178-4869-ae4c-baba6576259b",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "command_line": "nltest /dclist:\nnltest \n/DOMAIN_TRUSTS"
+    },
+    {
+      "type": "tool",
+      "id": "tool--ece2af44-0825-4f8a-917a-26ab8bec2fe4",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Any Desk",
+      "description": "In addition, the authoring organizations observed Akira threat actors abusing remote access tools such as \nAnyDesk and LogMeIn [T1219] to maintain persistence and blend in with administrator activity."
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--c33de82d-a45f-47fd-a658-abebdcf27100",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR"
+    },
+    {
+      "type": "tool",
+      "id": "tool--b28d77f3-7f61-4777-8c3b-322dcd5adf3e",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "LogMEIn"
+    },
+    {
+      "type": "tool",
+      "id": "tool--3cddb208-995c-40d2-9b17-dd9221b57665",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Impacket",
+      "description": "Threat actors leverage Impacket (an open source tool designed for network protocol manipulation) to \nexecute the remote command wmiexec.py."
+    },
+    {
+      "type": "attack-condition",
+      "id": "attack-condition--21ac3e37-26d6-44bd-817a-059790258b23",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "description": "Newly created VMDK"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--5619f60d-f9a9-4e77-9921-88d399fbad6e",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Security Account Manager",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1003.002",
+      "technique_ref": "attack-pattern--1644e709-12d2-41e5-a60f-3470991f5011",
+      "effect_refs": [
+        "attack-action--76828c4a-9c76-46b3-8903-2230ce39bb4e"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--e4b71f46-2efb-4eb3-a168-7ba76e3b5fd6",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "NTDS",
+      "tactic_id": "TA0006",
+      "tactic_ref": "x-mitre-tactic--2558fd61-8c75-4730-94c4-11926db2a263",
+      "technique_id": "T1003.003",
+      "technique_ref": "attack-pattern--edf91964-b26e-4b4a-9600-ccacd7d7df24",
+      "effect_refs": [
+        "attack-action--76828c4a-9c76-46b3-8903-2230ce39bb4e"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--b4f2148c-6423-4a58-8037-45b8ce5e8e79",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Remote Access Tools like AnyDes, LogMeIn or MobaXterm",
+      "tactic_id": "TA0011",
+      "tactic_ref": "x-mitre-tactic--f72804c5-f15a-449e-a5da-2eecd181f813",
+      "technique_id": "T1219",
+      "technique_ref": "attack-pattern--4061e78c-1284-44b4-9116-73e4ac3912f7",
+      "description": "To pivot laterally, Akira threat actors use legitimate remote access tools like AnyDesk or LogMeIn",
+      "effect_refs": [
+        "attack-operator--6f905889-8bab-4be1-9b2d-a3940ffc60b2"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--2bec2a5a-f04c-42dd-9a17-52a049aab315",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "SSH",
+      "tactic_id": "TA0008",
+      "tactic_ref": "x-mitre-tactic--7141578b-e50b-4dcc-bfa4-08a8dd689e9e",
+      "technique_id": "T1021.004",
+      "technique_ref": "attack-pattern--2db31dcd-54da-405d-acef-b9129b816ed6",
+      "effect_refs": [
+        "attack-operator--6f905889-8bab-4be1-9b2d-a3940ffc60b2"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--6f905889-8bab-4be1-9b2d-a3940ffc60b2",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR",
+      "effect_refs": [
+        "attack-action--101cab98-5e72-4808-9e1c-f855c95689c1",
+        "attack-action--bb422985-4cf4-4407-af6e-46f0f55401d5",
+        "attack-action--9ad8885f-12c4-487c-bc54-13746d474100"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "tool--a411ecac-1814-4b6f-b79d-d6d8d470de62",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "MobaXterm"
+    },
+    {
+      "type": "attack-asset",
+      "id": "attack-asset--ec9ac88a-f29e-4ea4-8af3-6304cc968fe3",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Virtual Machine Disk (VMDK) of the DC",
+      "description": "The authoring organizations observed Akira threat actors creating new user accounts and adding them to \nthe administrator group to establish a foothold in the environment [T1136.001]. In a reported incident, \nAkira threat actors bypassed Virtual Machine Disk (VMDK) file protection by temporarily powering down the \ndomain controller’s VM, copying the VMDK files, and attaching them to a newly created VM. This sequence \nof actions enabled them to extract the NTDS.dit file and the SYSTEM hive, ultimately compromising a \nhighly privileged domain administrator’s account [T1003.002][T1003.003].11 Akira threat actors have also \nbeen observed leveraging services like Veeam.Backup.MountService.exe for privilege escalation (CVE\u00022024-40711) [T1068]."
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--2a39208b-e66d-4115-8271-40d3820854a4",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Tunneling Tools like Ngrok to establish C2",
+      "tactic_id": "TA0011",
+      "tactic_ref": "x-mitre-tactic--f72804c5-f15a-449e-a5da-2eecd181f813",
+      "technique_id": "T1572",
+      "technique_ref": "attack-pattern--4fe28b27-b13c-453e-a386-c2ef362a573b",
+      "description": "The authoring organizations observed Akira threat actors establishing command and control (C2) \ncommunications by using tunneling utilities, such as Ngrok [T1572], to initiate encrypted sessions that bypass perimeter monitoring. They also use PowerShell and Windows Management Instrumentation \nCommand-line (WMIC) [T1059.001] to disable services and execute malicious scripts.",
+      "effect_refs": [
+        "attack-operator--e6449d42-8a41-49f0-8cac-82f83e82164c"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--48786cbc-8372-47f3-adc0-2c6a3e6cc932",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Windows Management Instrumentation",
+      "tactic_id": "TA0002",
+      "tactic_ref": "x-mitre-tactic--4ca45d45-df4d-4613-8980-bac22d278fa5",
+      "technique_id": "T1047",
+      "technique_ref": "attack-pattern--01a5a209-b94c-450b-b7f9-946497d91055",
+      "description": "They also use PowerShell and Windows Management Instrumentation \nCommand-line (WMIC) [T1059.001] to disable services and execute malicious scripts.",
+      "effect_refs": [
+        "attack-operator--7b1f7e60-7b2c-42ac-aa4f-11d778880e95"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--7b1f7e60-7b2c-42ac-aa4f-11d778880e95",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR",
+      "effect_refs": [
+        "attack-action--99b9b99d-1b9f-45ab-8b2f-1fc002f8a5f1"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--0ff267fd-635a-4e2d-87c5-c6d20065f867",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Multi-hop Proxy",
+      "tactic_id": "TA0011",
+      "tactic_ref": "x-mitre-tactic--f72804c5-f15a-449e-a5da-2eecd181f813",
+      "technique_id": "T1090.003",
+      "technique_ref": "attack-pattern--a782ebe2-daba-42c7-bc82-e8e9d923162d",
+      "description": "The Akira ransom \nnote provides each company with a unique code and instructions to contact the threat actors via a .onion\nURL, which is accessible through the Tor network [T1090.003][T1573.002]",
+      "effect_refs": [
+        "attack-operator--540b83e8-cc3f-41d2-a5fa-6d3459183855"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--0884e110-3cf6-4c5b-ae18-483a79b03b0b",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Asymmetric Cryptography",
+      "tactic_id": "TA0011",
+      "tactic_ref": "x-mitre-tactic--f72804c5-f15a-449e-a5da-2eecd181f813",
+      "technique_id": "T1573.002",
+      "technique_ref": "attack-pattern--bf176076-b789-408e-8cba-7275e81c0ada",
+      "description": "The Akira ransom \nnote provides each company with a unique code and instructions to contact the threat actors via a .onion\nURL, which is accessible through the Tor network [T1090.003][T1573.002]",
+      "effect_refs": [
+        "attack-operator--540b83e8-cc3f-41d2-a5fa-6d3459183855"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--540b83e8-cc3f-41d2-a5fa-6d3459183855",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "AND",
+      "effect_refs": [
+        "attack-action--df79cdb6-fd59-49ff-8e16-ab5c621101ba"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--cfd26a83-2a77-4890-b779-b0727d426f21",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR"
+    },
+    {
+      "type": "file",
+      "id": "file--79ba031a-57f4-4f38-a608-98f127c3fbce",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "akira_readme.txt"
+    },
+    {
+      "type": "tool",
+      "id": "tool--b1c0fd0a-317f-4950-b4af-ed85b1d086bd",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "WinSCP",
+      "description": "A free, open source FTP (including SSH FTP), WebDAV, Amazon S3, and secure copy \nprotocol client. Akira threat actors use it to transfer data from a compromised network \nto actor-controlled accounts"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--ffd74483-72e2-4af8-88e9-b8e77b6777a9",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Exfiltration Over Alternative Protocol via Win SCP or FileZilla or Putty",
+      "tactic_id": "TA0010",
+      "tactic_ref": "x-mitre-tactic--9a4e74ab-5008-408c-84bf-a10dfbc53462",
+      "technique_id": "T1048",
+      "technique_ref": "attack-pattern--a19e86f8-1c0a-4fea-8407-23b73d615776",
+      "description": "A free, open source FTP (including SSH FTP), WebDAV, Amazon S3, and secure copy \nprotocol client. Akira threat actors use it to transfer data from a compromised network \nto actor-controlled accounts",
+      "effect_refs": [
+        "attack-operator--e6449d42-8a41-49f0-8cac-82f83e82164c"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--e6449d42-8a41-49f0-8cac-82f83e82164c",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR",
+      "effect_refs": [
+        "attack-condition--767e1976-91e0-458e-909b-52122d68e032"
+      ]
+    },
+    {
+      "type": "tool",
+      "id": "tool--6286f364-6692-402f-8159-60e014ff2836",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "FileZilla",
+      "description": "An open source client that enables users to transfer files between servers. Akira threat \nactors use it maliciously for data exfiltration [T1048]"
+    },
+    {
+      "type": "tool",
+      "id": "tool--d6f661ef-1cf4-4fb8-b729-0d43c4bc346e",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "PuTTY/PSCP",
+      "description": "Variants of Secure Copy Protocol (SCP)/SFTP tools that can be used for data exfiltration \nor remote management [T1048]."
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--10fada73-4f87-4be0-90cd-bd13b5ef8607",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "OR"
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--9e845cb5-12f0-491f-808d-28e96884d43f",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Disable or Modify System Firewall",
+      "tactic_id": "TA0005",
+      "tactic_ref": "x-mitre-tactic--78b23412-0651-46d7-a540-170a1ce8bd5a",
+      "technique_id": "T1562.004",
+      "technique_ref": "attack-pattern--5372c5fe-f424-4def-bcd5-d3a8e770f07b",
+      "description": "Akira threat actors use the allssh modify_firewall command to \nopen specific ports on the eth0 interface.",
+      "effect_refs": [
+        "attack-operator--2b2a45f8-0a21-488b-b3c9-931097a4b4ba"
+      ]
+    },
+    {
+      "type": "attack-operator",
+      "id": "attack-operator--2b2a45f8-0a21-488b-b3c9-931097a4b4ba",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "operator": "AND",
+      "effect_refs": [
+        "attack-condition--97bb4f4c-9cdb-4059-9a81-603cf4c11e98"
+      ]
+    },
+    {
+      "type": "attack-action",
+      "id": "attack-action--0fbff4d8-499e-4d68-bb0c-b8073885f564",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "extensions": {
+        "extension-definition--fb9c968a-745b-4ade-9b25-c324172197f4": {
+          "extension_type": "new-sdo"
+        }
+      },
+      "name": "Proxy Through Victim",
+      "tactic_id": "TA0030",
+      "tactic_ref": "x-mitre-tactic--987cda6d-eb77-406b-bf68-bcb5f3d2e1df",
+      "technique_id": "T1604",
+      "technique_ref": "attack-pattern--5ca3c7ec-55b2-4587-9376-cf6c96f8047a",
+      "description": "Akira threat actors use a compromised device as a proxy server to \nconceal their malicious C2 infrastructure and associated IP address\nfrom network defenders."
+    },
+    {
+      "type": "infrastructure",
+      "id": "infrastructure--3925622e-4cdd-4d02-bd29-c6a92fcffed9",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "name": "Malicious C2 infrastructure",
+      "description": "Akira threat actors use a compromised device as a proxy server to \nconceal their malicious C2 infrastructure and associated IP address\nfrom network defenders."
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--40c7984a-1c7a-4665-bc1d-ff67d273ce77",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "target_ref": "attack-action--56f21d52-4087-4a07-a7ab-e7650436ea2f"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--56298b66-07e0-48dd-a6a2-769f6cf7fb24",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "target_ref": "attack-action--69421f73-38a3-4b2e-a581-ed68685b5b0b"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--dbe3d961-3ada-47ba-9c5a-81a93be31336",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "target_ref": "attack-action--3a759887-caec-42f3-916f-38eafa1ece43"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--9372bcda-ae74-4207-be2e-972e3801f5f7",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "target_ref": "attack-action--9e2ae49f-b53b-4623-905b-a6c31a4ad7d7"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ee07d5c9-52ec-4eed-b228-513f193b5821",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "target_ref": "attack-action--712efdbf-edfb-43e5-bfab-e323c47a9be5"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--0d9c7f5b-1310-4990-9bd4-455302e06b3c",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "target_ref": "attack-action--a043465b-83de-4e2a-b6a7-f9cb93c70249"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ef174edf-c1b8-4bec-b332-c91b628f5bcf",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "threat-actor--ca740160-3660-4f3e-a139-6796614264b6",
+      "target_ref": "attack-action--0a23c4f2-afaa-4835-a914-d590ebe79325"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--f3ef4ab3-544b-48b7-829d-57965d7c6bc0",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--bb58c189-f8d5-4116-bf3e-84c44d32ea82",
+      "target_ref": "attack-action--7365d96b-5638-4857-a544-7818cc0a30cf"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--d8a14cd0-0fad-49a0-9675-aa6fa112d5c4",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--bb58c189-f8d5-4116-bf3e-84c44d32ea82",
+      "target_ref": "attack-asset--ec9ac88a-f29e-4ea4-8af3-6304cc968fe3"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--54818d1a-9f1e-4e26-badc-0cf8fa32acfe",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--e47998a9-c0e6-47e5-8ff5-6d3ff6435759",
+      "target_ref": "user-account--0136fde6-6914-4e87-8618-52df6eaad529"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--f956f284-5625-4556-8fcf-58d4ec56d577",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "user-account--0136fde6-6914-4e87-8618-52df6eaad529",
+      "target_ref": "attack-condition--21ac3e37-26d6-44bd-817a-059790258b23"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--9acdfc87-bf72-4735-b871-301580d52d78",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "user-account--0136fde6-6914-4e87-8618-52df6eaad529",
+      "target_ref": "attack-asset--ec9ac88a-f29e-4ea4-8af3-6304cc968fe3"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--a5edd4e9-3996-4afd-a4e2-8d3b0d6fe5f9",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--76828c4a-9c76-46b3-8903-2230ce39bb4e",
+      "target_ref": "tool--93555eff-8c08-409c-b003-0c60d2ca65a3"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--cd19b8df-2d58-4e5a-8a06-3577f74bf320",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--76828c4a-9c76-46b3-8903-2230ce39bb4e",
+      "target_ref": "tool--4c69b4a4-6a6f-4141-ac76-fefaf88ce2dd"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--4f0e2bab-0ee2-4930-abd1-03007526312d",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--76828c4a-9c76-46b3-8903-2230ce39bb4e",
+      "target_ref": "process--c9c87e10-67a7-44a0-9c56-7323163a4ef7"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--bce3dada-86ba-4696-8086-cb6f4d967d0b",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--2ac882c3-4128-4b41-96d6-7f45e1db721b",
+      "target_ref": "tool--68887d9e-d94f-4e0b-8b94-32e01c9e45fb"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--4d7ed8c4-9779-4ced-b337-14a7056daa98",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--645cb6b0-fc35-40fe-9e1d-20f6e0c6f30f",
+      "target_ref": "tool--cf42931c-d967-4919-b079-6e2834a4942e"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e7796366-1b45-4e2b-aa15-4b848e298548",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--645cb6b0-fc35-40fe-9e1d-20f6e0c6f30f",
+      "target_ref": "tool--24f0f845-f8af-4a71-aae8-30fb9a639ccb"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--a770b2cc-2dbe-4b60-9259-f374d4b546cc",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--3eadda89-134b-40ec-8b87-e4fbf9dff062",
+      "target_ref": "tool--3771c325-6369-4e28-bc0e-df173f86282c"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--9a4effe7-0031-48d9-9b6e-ce07743d18b8",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--97bb4f4c-9cdb-4059-9a81-603cf4c11e98",
+      "target_ref": "attack-action--a4596a30-437d-45cb-8362-1799815af1a6"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--9b872003-1854-40a8-8a76-562c6bcf07de",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--97bb4f4c-9cdb-4059-9a81-603cf4c11e98",
+      "target_ref": "attack-action--0fbff4d8-499e-4d68-bb0c-b8073885f564"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ede4558b-e327-4492-9876-66d0adb515d1",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--bb422985-4cf4-4407-af6e-46f0f55401d5",
+      "target_ref": "tool--bfae396c-45bf-4a68-b98f-0bcf06d35645"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--2cf5d53c-6776-4ed6-8c36-d961d3903088",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--9ad8885f-12c4-487c-bc54-13746d474100",
+      "target_ref": "tool--7822c587-6ec0-4e03-8f33-5e4960702954"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--3e1d440e-d74a-4656-9b1a-c1aada45a026",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--767e1976-91e0-458e-909b-52122d68e032",
+      "target_ref": "attack-action--48786cbc-8372-47f3-adc0-2c6a3e6cc932"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ef3a66ce-ab61-4887-9891-743b4621fc3b",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--767e1976-91e0-458e-909b-52122d68e032",
+      "target_ref": "attack-action--74c00ca6-da1d-4686-9bbb-580345729bab"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--606f126c-7ffb-4c68-a634-141cf7b3670c",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--7833b69d-85b7-4d5d-9b28-53cf50445f04",
+      "target_ref": "directory--787df439-ce3f-4825-a844-e140e122aa1a"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--e0748f87-fff1-4898-89b4-1356a0a911cb",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--74c00ca6-da1d-4686-9bbb-580345729bab",
+      "target_ref": "file--002d129a-4b2b-4dc7-a71f-dbf5d9641a1c"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--3243956f-dc22-4e89-870b-0a60511cd6db",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--74c00ca6-da1d-4686-9bbb-580345729bab",
+      "target_ref": "file--bf645649-d9b0-4c16-993c-041310ba5ef4"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--34dbb088-9b77-4347-9cf7-be9707f534fd",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "process--b23164b0-bc5b-4f20-a6cd-e21491875cd7",
+      "target_ref": "attack-action--74c00ca6-da1d-4686-9bbb-580345729bab"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--643716c1-0df0-4d3c-a8ef-a75f66126ee2",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--a4596a30-437d-45cb-8362-1799815af1a6",
+      "target_ref": "tool--3cddb208-995c-40d2-9b17-dd9221b57665"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--48faac78-9ff9-44d5-9921-6adde93a07aa",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--8ed12152-fd6c-42eb-a53e-8eb58b58ba6d",
+      "target_ref": "attack-asset--ec9ac88a-f29e-4ea4-8af3-6304cc968fe3"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--4b1f0579-4fe3-4e7b-aff5-f858ccc52f43",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "tool--5d24bdde-38a3-4024-b7a6-999df624491a",
+      "target_ref": "attack-action--a043465b-83de-4e2a-b6a7-f9cb93c70249"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--dd13a2c5-25fa-4c43-95ab-2e855b0f246f",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "tool--5d24bdde-38a3-4024-b7a6-999df624491a",
+      "target_ref": "attack-condition--bb58c189-f8d5-4116-bf3e-84c44d32ea82"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--c4782093-7521-4d10-b68e-90b0ca221f51",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--c33de82d-a45f-47fd-a658-abebdcf27100",
+      "target_ref": "tool--ece2af44-0825-4f8a-917a-26ab8bec2fe4"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--0ca1c61d-65d6-4922-8230-38aebca3ac2d",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--c33de82d-a45f-47fd-a658-abebdcf27100",
+      "target_ref": "tool--b28d77f3-7f61-4777-8c3b-322dcd5adf3e"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--b401e212-9a2f-4ac2-9c04-7eaadda31133",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--21ac3e37-26d6-44bd-817a-059790258b23",
+      "target_ref": "attack-action--5619f60d-f9a9-4e77-9921-88d399fbad6e"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--733276bd-707a-4368-a3ad-64afdb831f0a",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-condition--21ac3e37-26d6-44bd-817a-059790258b23",
+      "target_ref": "attack-action--e4b71f46-2efb-4eb3-a168-7ba76e3b5fd6"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--69afaad7-b8ee-4277-bc5d-fd7be27a7e3c",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--b4f2148c-6423-4a58-8037-45b8ce5e8e79",
+      "target_ref": "tool--a411ecac-1814-4b6f-b79d-d6d8d470de62"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--71027804-e3af-4978-b2bb-2421d2dbd1d2",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--6f905889-8bab-4be1-9b2d-a3940ffc60b2",
+      "target_ref": "tool--bfae396c-45bf-4a68-b98f-0bcf06d35645"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--c79cfc6f-9c22-4735-83ff-dc0c5b773585",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--cfd26a83-2a77-4890-b779-b0727d426f21",
+      "target_ref": "file--cf28dd39-b696-4316-b5eb-484c3c784cc4"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--c2e7f83f-1e5c-4e54-9ec3-0d7ae164f31b",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--cfd26a83-2a77-4890-b779-b0727d426f21",
+      "target_ref": "file--79ba031a-57f4-4f38-a608-98f127c3fbce"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--210a7736-80bb-4a52-9b52-0028d8e04392",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--10fada73-4f87-4be0-90cd-bd13b5ef8607",
+      "target_ref": "tool--b1c0fd0a-317f-4950-b4af-ed85b1d086bd"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--c5c7ff43-4d98-4074-a1f3-8974b86bb04c",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--10fada73-4f87-4be0-90cd-bd13b5ef8607",
+      "target_ref": "tool--6286f364-6692-402f-8159-60e014ff2836"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--09d77594-a8d4-48b1-9a2b-cae50566ee66",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.341Z",
+      "modified": "2026-03-13T15:42:08.341Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-operator--10fada73-4f87-4be0-90cd-bd13b5ef8607",
+      "target_ref": "tool--d6f661ef-1cf4-4fb8-b729-0d43c4bc346e"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--ebf596d1-bb6e-4285-bc37-182a5cb56c50",
+      "spec_version": "2.1",
+      "created": "2026-03-13T15:42:08.342Z",
+      "modified": "2026-03-13T15:42:08.342Z",
+      "relationship_type": "related-to",
+      "source_ref": "attack-action--0fbff4d8-499e-4d68-bb0c-b8073885f564",
+      "target_ref": "infrastructure--3925622e-4cdd-4d02-bd29-c6a92fcffed9"
+    }
+  ]
+}
